@@ -1,0 +1,42 @@
+{
+    "books": [
+        {
+            "id": "B-TUCBB",
+            "title": "game of thromne",
+            "author": "me",
+            "Total_copies": 30,
+            "available_copies": 31,
+            "added_on": "2025-12-27 22:22:42"
+        },
+        {
+            "id": "B-T086F",
+            "title": "sheriyans",
+            "author": "sarh",
+            "Total_copies": 5,
+            "available_copies": 5,
+            "added_on": "2025-12-27 22:34:22"
+        },
+        {
+            "id": "B-OFEIH",
+            "title": "Astrology",
+            "author": "Tanish Deshpande",
+            "Total_copies": 9,
+            "available_copies": 9,
+            "added_on": "2025-12-30 22:11:59"
+        }
+    ],
+    "members": [
+        {
+            "id": "M-K5T9J",
+            "name": "Tanish",
+            "email": "tanish234@gmail.com",
+            "borrow": []
+        },
+        {
+            "id": "M-MM9ZC",
+            "name": "sathvik Merugu",
+            "email": "sathvik@123gmail.com",
+            "borrow": []
+        }
+    ]
+}
